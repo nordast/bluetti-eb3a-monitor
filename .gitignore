@@ -1,0 +1,19 @@
+# PlatformIO build output (firmware binaries contain your Wi-Fi password and bot token!)
+.pio/
+
+# Personal configuration with secrets — use include/config.example.h as a template
+include/config.h
+
+# Python virtualenv (used to install PlatformIO)
+.venv/
+venv/
+
+# IDE / editor
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
